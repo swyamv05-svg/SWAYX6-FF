@@ -26,4 +26,14 @@ const grid=document.getElementById('devices');names.forEach((n,i)=>{const b=docu
 function openModal(n){document.getElementById('chosen').textContent=n+' Headshot Pack';document.getElementById('modal').classList.add('show');document.body.style.overflow='hidden'}function closeModal(){document.getElementById('modal').classList.remove('show');document.body.style.overflow=''}
 const qr=document.getElementById('qr');qr.onload=()=>{qr.style.display='block';document.getElementById('qrplaceholder').style.display='none'};qr.onerror=()=>{qr.style.display='none';document.getElementById('qrplaceholder').style.display='block'};
 function submitProof(){const f=document.getElementById('proof').files[0];document.getElementById('status').textContent=f?'Screenshot selected. Upload is a visual demo only; backend is not connected, so no order was sent.':'Please choose a payment screenshot first.'}
-</script></body></html>
+</script>
+
+<div style="text-align:center; padding:20px;">
+  <h2>SCAN & PAY ₹69</h2>
+  <img src="payment-qr.png" alt="Payment QR Code"
+       style="width:250px; max-width:90%; border-radius:12px;">
+  <p>Pay ₹69</p>
+</div>
+
+</body>
+</html>
